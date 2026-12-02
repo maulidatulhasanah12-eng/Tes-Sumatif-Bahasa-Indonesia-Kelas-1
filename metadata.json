@@ -1,0 +1,8 @@
+{
+  "name": "Tes Sumatif Bahasa Indonesia kelas 1",
+  "description": "Aplikasi Tes Sumatif Bahasa Indonesia Materi Bunyi Apa Kelas 1 SD Negeri 2 Airkuning dengan sinkronisasi Google Spreadsheet, unduh PDF naskah & hasil tes, serta panel guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
